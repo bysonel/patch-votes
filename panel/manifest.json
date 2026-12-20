@@ -1,0 +1,170 @@
+[
+  {
+    "path": "data/single_prompt/gemini_3_7_flash-run1.parquet",
+    "size": 554830939,
+    "lfs": {
+      "oid": "dee351735e2dd3a1115501c475ec8f7df054ab58da3bf21ea9a9b1fea5c6166e"
+    }
+  },
+  {
+    "path": "data/single_prompt/gemini_3_7_flash-run2.parquet",
+    "size": 276013776,
+    "lfs": {
+      "oid": "e495ace6c2e6ae55c6c1acc48302eb5bdfa85d73c0b35290d25c5a3349915fa6"
+    }
+  },
+  {
+    "path": "data/single_prompt/gemini_3_7_flash-run3.parquet",
+    "size": 319795371,
+    "lfs": {
+      "oid": "0177e4508dcae5b9704823164383688fa3e873c99a671ca381969d1fcb9d17c6"
+    }
+  },
+  {
+    "path": "data/single_prompt/luna-run1.parquet",
+    "size": 20691558,
+    "lfs": {
+      "oid": "1a7af8a0531b4d1283bca357b00f1e4f42ab65b4a5088bee8082a95ff6e2017b"
+    }
+  },
+  {
+    "path": "data/single_prompt/luna-run2.parquet",
+    "size": 20305155,
+    "lfs": {
+      "oid": "53855644b4dc24ac7cf37e7d9d864c7214e5ffff00572b373b49c82eba84b91d"
+    }
+  },
+  {
+    "path": "data/single_prompt/luna-run3.parquet",
+    "size": 20569291,
+    "lfs": {
+      "oid": "1ae2253c838597906de68a80dc9c8f918a821d198b897db51586b4db2d5f8a54"
+    }
+  },
+  {
+    "path": "data/single_prompt/mini-run1.parquet",
+    "size": 33149315,
+    "lfs": {
+      "oid": "0b85264ffba2a84e6e678ad91a0868f6bca4521c97f428389bb0f52476a44665"
+    }
+  },
+  {
+    "path": "data/single_prompt/mini-run2.parquet",
+    "size": 32259557,
+    "lfs": {
+      "oid": "b55c3384bcb962fbd644ff964d72d744104051cc9a7dd41648a86913b2ef23c3"
+    }
+  },
+  {
+    "path": "data/single_prompt/mini-run3.parquet",
+    "size": 32154522,
+    "lfs": {
+      "oid": "5390de4feca59eace8a8b7c50330dba21e9f83be8fda1cb1241d07bec3aae7b2"
+    }
+  },
+  {
+    "path": "data/single_prompt/terra-run1.parquet",
+    "size": 21630042,
+    "lfs": {
+      "oid": "5711a1547e4ace06c246b3e062ca3e60e841b09f7857ff800ec98072309701e6"
+    }
+  },
+  {
+    "path": "data/single_prompt/terra-run2.parquet",
+    "size": 21736655,
+    "lfs": {
+      "oid": "7e7d67a91752d29d3109a2a4d179b8973b86e7337987e941f72732e045956448"
+    }
+  },
+  {
+    "path": "data/single_prompt/terra-run3.parquet",
+    "size": 21728884,
+    "lfs": {
+      "oid": "9a18568e4b1319b63820bd6f71cddfb6680ee22154a1684f509ef93bf5c36415"
+    }
+  },
+  {
+    "path": "data/split_prompt/gemini_3_7_flash-run1.parquet",
+    "size": 733664992,
+    "lfs": {
+      "oid": "c90b549aeaea62852207367168c2eeadc2c0dfdab625671c978f151d1625944d"
+    }
+  },
+  {
+    "path": "data/split_prompt/gemini_3_7_flash-run2.parquet",
+    "size": 698039552,
+    "lfs": {
+      "oid": "0dfec228d17bf7da3a3a9d4a185dba53c3f250e42aa20ae8802b9b02c712efab"
+    }
+  },
+  {
+    "path": "data/split_prompt/gemini_3_7_flash-run3.parquet",
+    "size": 676500838,
+    "lfs": {
+      "oid": "7c89af19125d0e2d75e34bacae7a8881b0b5d9bf1e228dea40b0777ec2f804c0"
+    }
+  },
+  {
+    "path": "data/split_prompt/luna-run1.parquet",
+    "size": 34261163,
+    "lfs": {
+      "oid": "e7da9df098f0f50eae7965b2b2b45a1a5809c90d74066b661becf461bca60aa0"
+    }
+  },
+  {
+    "path": "data/split_prompt/luna-run2.parquet",
+    "size": 34025751,
+    "lfs": {
+      "oid": "e63641b0b32088c80875958773a56cca37b747f895ef2f9b3c943b55c4d5e7f1"
+    }
+  },
+  {
+    "path": "data/split_prompt/luna-run3.parquet",
+    "size": 33438159,
+    "lfs": {
+      "oid": "5f9fdccc604ef255038097f9866fdd91b9d8b5ae60ecb4772cc97b06e53e71b9"
+    }
+  },
+  {
+    "path": "data/split_prompt/mini-run1.parquet",
+    "size": 51848701,
+    "lfs": {
+      "oid": "6b9fb73adb9cd49c3bde3a54c7116dd9ea938e36b18d9a6c781e30038b8f373f"
+    }
+  },
+  {
+    "path": "data/split_prompt/mini-run2.parquet",
+    "size": 51338866,
+    "lfs": {
+      "oid": "f99e72599abc8d52dfc6f846750ba1159ab3377f92f023f31864f9bde4bb8484"
+    }
+  },
+  {
+    "path": "data/split_prompt/mini-run3.parquet",
+    "size": 51462811,
+    "lfs": {
+      "oid": "64e0285bfd9db92ffc0842f0522710fc9eba2f4c9a690d584e7206917cce7eab"
+    }
+  },
+  {
+    "path": "data/split_prompt/terra-run1.parquet",
+    "size": 36880219,
+    "lfs": {
+      "oid": "bd9c2a4b9cc116e4aeea22baa134b145c2bfc2e97792a6824df1cb2876bb2b05"
+    }
+  },
+  {
+    "path": "data/split_prompt/terra-run2.parquet",
+    "size": 37290565,
+    "lfs": {
+      "oid": "968f34a63e33858dc92614b54ef49a88eafe90b49036c1879e1d58a103c661e5"
+    }
+  },
+  {
+    "path": "data/split_prompt/terra-run3.parquet",
+    "size": 36873238,
+    "lfs": {
+      "oid": "5a65e52a21c89cce548c37f88afb7f911d7efd3ac99a3fee19b187fe23d62dac"
+    }
+  }
+]

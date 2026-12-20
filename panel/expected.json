@@ -1,0 +1,228 @@
+[
+  {
+    "arm": "single_prompt",
+    "four": 0.5304232804232805,
+    "six": 0.5088888888888888,
+    "unique4": 0.5302116402116402,
+    "unique6": 0.5089417989417989,
+    "balanced6": 0.5435978835978836,
+    "losses": 0.0464021164021164,
+    "gains": 0.02486772486772487,
+    "available4": 0.6628747795414462,
+    "available6": 0.6686772486772486,
+    "reverse4": 0.5309700176366843,
+    "reverse6": 0.5097883597883598,
+    "candidates_only": 0.5302292768959436,
+    "token4": 0.5279541446208112,
+    "token6": 0.5084126984126984,
+    "gemini_3_7_flash": 0.599047619047619,
+    "all": {
+      "tasks": 700,
+      "negative": 9,
+      "delta": -0.021534391534391534,
+      "minloo": -0.0275357056402808,
+      "maxloo": -0.01836597717981573,
+      "repo_bootstrap": [
+        -0.034484741633966094,
+        -0.0070498971096468535
+      ]
+    },
+    "complete": {
+      "tasks": 654,
+      "negative": 9,
+      "delta": -0.02189753463963454,
+      "minloo": -0.028060337332637804,
+      "maxloo": -0.017995026828949094,
+      "repo_bootstrap": [
+        -0.034825322520687804,
+        -0.007269491364310701
+      ]
+    },
+    "crossfit": {
+      "panel": 0.5435978835978835,
+      "one_model": 0.599047619047619,
+      "either": 0.599047619047619,
+      "choices": [
+        [
+          "ansible__ansible",
+          3,
+          7,
+          7
+        ],
+        [
+          "element-hq__element-web",
+          3,
+          7,
+          7
+        ],
+        [
+          "flipt-io__flipt",
+          3,
+          7,
+          7
+        ],
+        [
+          "future-architect__vuls",
+          3,
+          7,
+          7
+        ],
+        [
+          "gravitational__teleport",
+          3,
+          7,
+          7
+        ],
+        [
+          "internetarchive__openlibrary",
+          3,
+          7,
+          7
+        ],
+        [
+          "navidrome__navidrome",
+          3,
+          7,
+          7
+        ],
+        [
+          "nodebb__nodebb",
+          3,
+          7,
+          7
+        ],
+        [
+          "protonmail__webclients",
+          3,
+          7,
+          7
+        ],
+        [
+          "qutebrowser__qutebrowser",
+          3,
+          7,
+          7
+        ],
+        [
+          "tutao__tutanota",
+          3,
+          7,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "arm": "split_prompt",
+    "four": 0.5080246913580246,
+    "six": 0.4768253968253968,
+    "unique4": 0.5066137566137566,
+    "unique6": 0.4747089947089947,
+    "balanced6": 0.5297354497354497,
+    "losses": 0.07,
+    "gains": 0.03880070546737213,
+    "available4": 0.6701940035273368,
+    "available6": 0.6841798941798942,
+    "reverse4": 0.5075661375661376,
+    "reverse6": 0.4767724867724868,
+    "candidates_only": 0.5078835978835979,
+    "token4": 0.5041622574955908,
+    "token6": 0.47465608465608466,
+    "gemini_3_7_flash": 0.55,
+    "all": {
+      "tasks": 700,
+      "negative": 8,
+      "delta": -0.031199294532627868,
+      "minloo": -0.03684592745480258,
+      "maxloo": -0.02662682977244113,
+      "repo_bootstrap": [
+        -0.05249278432822054,
+        -0.007852121554331353
+      ]
+    },
+    "complete": {
+      "tasks": 571,
+      "negative": 8,
+      "delta": -0.0333398196795745,
+      "minloo": -0.03872693986762429,
+      "maxloo": -0.028504336100067435,
+      "repo_bootstrap": [
+        -0.05337980309006536,
+        -0.010882198720019502
+      ]
+    },
+    "crossfit": {
+      "panel": 0.5297354497354497,
+      "one_model": 0.5352380952380952,
+      "either": 0.5352380952380952,
+      "choices": [
+        [
+          "ansible__ansible",
+          3,
+          7,
+          7
+        ],
+        [
+          "element-hq__element-web",
+          3,
+          7,
+          7
+        ],
+        [
+          "flipt-io__flipt",
+          3,
+          7,
+          7
+        ],
+        [
+          "future-architect__vuls",
+          3,
+          7,
+          7
+        ],
+        [
+          "gravitational__teleport",
+          3,
+          7,
+          7
+        ],
+        [
+          "internetarchive__openlibrary",
+          3,
+          5,
+          5
+        ],
+        [
+          "navidrome__navidrome",
+          3,
+          7,
+          7
+        ],
+        [
+          "nodebb__nodebb",
+          3,
+          5,
+          5
+        ],
+        [
+          "protonmail__webclients",
+          3,
+          7,
+          7
+        ],
+        [
+          "qutebrowser__qutebrowser",
+          3,
+          7,
+          7
+        ],
+        [
+          "tutao__tutanota",
+          3,
+          7,
+          7
+        ]
+      ]
+    }
+  }
+]

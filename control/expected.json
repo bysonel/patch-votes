@@ -1,0 +1,34 @@
+{
+  "nano_zero": {
+    "one_test": 478650,
+    "repeated": 493500,
+    "five_test": 493500,
+    "equal_test": 331743,
+    "other_test": 371685,
+    "equal_qwen": 331743,
+    "other_qwen": 230805,
+    "five_qwen": 144750,
+    "equal_deepswe": 310974,
+    "other_deepswe": 265224,
+    "five_deepswe": 196500,
+    "equal_devstral": 214206,
+    "other_devstral": 371685,
+    "five_devstral": 493500
+  },
+  "r2e_default": {
+    "one_test": 257700,
+    "repeated": 274500,
+    "five_test": 280500,
+    "equal_test": 270810,
+    "other_test": 282090,
+    "equal_qwen": 270810,
+    "other_qwen": 223377,
+    "five_qwen": 202500,
+    "equal_deepswe": 236307,
+    "other_deepswe": 267429,
+    "five_deepswe": 282750,
+    "equal_devstral": 244317,
+    "other_devstral": 282090,
+    "five_devstral": 276750
+  }
+}
